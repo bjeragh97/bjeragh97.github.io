@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bader Jeragh</title>
+<meta name="description" content="Bader Jeragh: engineer in Kuwait. Founder of Aivaro, senior engineer at Boubyan Bank, co-builder of Orchestrator, a multi-agent system for GitHub issues.">
+<meta name="theme-color" content="#fbfaf7">
+<meta property="og:title" content="Bader Jeragh">
+<meta property="og:description" content="Engineer in Kuwait. Founder of Aivaro, senior engineer at Boubyan Bank, co-builder of Orchestrator, a multi-agent system that has worked nearly 1,000 GitHub issues.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5d50'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial,sans-serif' font-size='28' font-weight='700' fill='%23fbfaf7' text-anchor='middle'%3EBJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --fg: #1b1b1a;
+    --muted: #6b6a66;
+    --line: #e3e0d8;
+    --card: #ffffff;
+    --accent: #2f5d50;
+    --accent-soft: #e6efe9;
+    --human: #8a5a12;
+    --human-soft: #f6ecda;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141413;
+      --fg: #ecebe6;
+      --muted: #9a9890;
+      --line: #2c2b28;
+      --card: #1b1b19;
+      --accent: #8cc3ad;
+      --accent-soft: #1f2d27;
+      --human: #e0b46a;
+      --human-soft: #2e2618;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 17px/1.6 "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 72px 24px 96px; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  .mono { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+
+  header h1 { font-size: 40px; line-height: 1.1; margin: 0 0 14px; font-weight: 600; letter-spacing: -0.02em; }
+  header p.lead { font-size: 19px; margin: 0 0 18px; max-width: 620px; }
+  .links { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 14px; }
+  .links a { text-decoration: none; }
+  .links a:hover { text-decoration: underline; }
+
+  section { margin-top: 72px; }
+  .eyebrow { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+  h2 { font-size: 28px; line-height: 1.2; margin: 0 0 12px; font-weight: 600; letter-spacing: -0.01em; }
+  h3 { font-size: 17px; margin: 36px 0 10px; font-weight: 600; }
+  p { margin: 0 0 14px; }
+  .sub { color: var(--muted); }
+
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin: 28px 0 8px; }
+  .stat { background: var(--card); padding: 16px 16px 14px; }
+  .stat b { display: block; font: 500 26px/1.1 "IBM Plex Mono", monospace; letter-spacing: -0.02em; }
+  .stat span { font-size: 13px; color: var(--muted); line-height: 1.35; display: block; margin-top: 6px; }
+
+  figure { margin: 28px 0 6px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 10px 10px; }
+  figure svg { display: block; width: 100%; height: auto; }
+  figcaption { font-size: 13px; color: var(--muted); padding: 6px 10px 2px; }
+  svg .box { fill: var(--card); stroke: var(--line); stroke-width: 1.5; }
+  svg .agent { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
+  svg .human { fill: var(--human-soft); stroke: var(--human); stroke-width: 1.5; }
+  svg text { fill: var(--fg); font-family: "IBM Plex Sans", sans-serif; font-size: 14px; }
+  svg text.t { font-weight: 600; }
+  svg text.m { fill: var(--muted); font-size: 12px; font-family: "IBM Plex Mono", monospace; }
+  svg .arrow { stroke: var(--muted); stroke-width: 1.5; fill: none; }
+  svg .loop { stroke: var(--accent); stroke-width: 1.5; fill: none; stroke-dasharray: 5 4; }
+  svg .loopt { fill: var(--accent); font-size: 12px; font-family: "IBM Plex Mono", monospace; }
+  svg .head { fill: var(--muted); }
+  svg .headl { fill: var(--accent); }
+
+  ol.steps { list-style: none; counter-reset: s; padding: 0; margin: 0; }
+  ol.steps li { counter-increment: s; position: relative; padding: 0 0 14px 40px; }
+  ol.steps li::before { content: counter(s); position: absolute; left: 0; top: 1px; width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--line); background: var(--card); font: 500 13px/24px "IBM Plex Mono", monospace; text-align: center; color: var(--muted); }
+
+  .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 6px; }
+  .choice { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+  .choice h4 { margin: 0 0 6px; font-size: 15px; font-weight: 600; }
+  .choice p { margin: 0; font-size: 15px; color: var(--muted); }
+
+  .roles { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .roles th, .roles td { text-align: left; padding: 9px 12px 9px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .roles th { font-weight: 500; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  .roles td:first-child { white-space: nowrap; font-weight: 500; }
+
+  .job { display: grid; grid-template-columns: 1fr auto; gap: 0 16px; padding: 18px 0; border-top: 1px solid var(--line); }
+  .job:last-of-type { border-bottom: 1px solid var(--line); }
+  .job h3 { margin: 0; font-size: 17px; }
+  .job .when { font-size: 13px; color: var(--muted); white-space: nowrap; padding-top: 3px; }
+  .job p { grid-column: 1 / -1; margin: 6px 0 0; color: var(--muted); font-size: 15px; }
+
+  footer { margin-top: 72px; font-size: 13px; color: var(--muted); }
+
+  @media (max-width: 640px) {
+    main { padding-top: 48px; }
+    header h1 { font-size: 32px; }
+    .stats { grid-template-columns: 1fr 1fr; }
+    .choices { grid-template-columns: 1fr; }
+    .job { grid-template-columns: 1fr; }
+    .job .when { padding-top: 2px; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Bader Jeragh</h1>
+  <p class="lead">Engineer in Kuwait. Founder of Aivaro and senior engineer at Boubyan Bank. I build production systems in regulated environments, and multi-agent tooling that ships real code.</p>
+  <div class="links mono">
+    <a href="mailto:bader97@gmail.com">bader97@gmail.com</a>
+    <a href="https://github.com/bjeragh97">GitHub</a>
+    <a href="https://www.linkedin.com/in/bader-jeragh-566645a4/">LinkedIn</a>
+  </div>
+</header>
+
+<section id="orchestrator">
+  <p class="eyebrow mono">Project</p>
+  <h2>Orchestrator</h2>
+  <p>A multi-agent system that takes a GitHub issue to a merged change. Different models plan, build and review each other's work over several rounds, and a person approves every merge. I co-built it, and we run Aivaro's development on it.</p>
+
+  <div class="stats">
+    <div class="stat"><b>~1,000</b><span>GitHub issues worked end to end</span></div>
+    <div class="stat"><b>3</b><span>model families: Claude, Codex, Grok</span></div>
+    <div class="stat"><b>3</b><span>review rounds by default</span></div>
+    <div class="stat"><b>1</b><span>human approval required per merge</span></div>
+  </div>
+
+  <figure>
+    <svg viewBox="0 0 720 215" role="img" aria-labelledby="flowTitle">
+      <title id="flowTitle">Orchestrator flow: a GitHub issue is claimed, planned by Claude, reviewed by Codex, implemented by Claude Opus, code-reviewed by Codex, repeated for three rounds by default, then approved by a human and merged.</title>
+      <defs>
+        <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="head"/></marker>
+        <marker id="ahl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="headl"/></marker>
+      </defs>
+
+      <!-- Row 1 -->
+      <rect class="box" x="10" y="20" width="150" height="62" rx="8"/>
+      <text class="t" x="85" y="46" text-anchor="middle">GitHub issue</text>
+      <text class="m" x="85" y="66" text-anchor="middle">claimed by an agent</text>
+
+      <rect class="agent" x="200" y="20" width="150" height="62" rx="8"/>
+      <text class="t" x="275" y="46" text-anchor="middle">Plan</text>
+      <text class="m" x="275" y="66" text-anchor="middle">Claude Fable / Opus</text>
+
+      <rect class="agent" x="390" y="20" width="150" height="62" rx="8"/>
+      <text class="t" x="465" y="46" text-anchor="middle">Plan review</text>
+      <text class="m" x="465" y="66" text-anchor="middle">Codex</text>
+
+      <rect class="agent" x="560" y="20" width="150" height="62" rx="8"/>
+      <text class="t" x="635" y="46" text-anchor="middle">Implement</text>
+      <text class="m" x="635" y="66" text-anchor="middle">Claude Opus</text>
+
+      <line class="arrow" x1="160" y1="51" x2="198" y2="51" marker-end="url(#ah)"/>
+      <line class="arrow" x1="350" y1="51" x2="388" y2="51" marker-end="url(#ah)"/>
+      <line class="arrow" x1="540" y1="51" x2="558" y2="51" marker-end="url(#ah)"/>
+
+      <!-- Row 2 -->
+      <rect class="agent" x="560" y="140" width="150" height="62" rx="8"/>
+      <text class="t" x="635" y="166" text-anchor="middle">Code review</text>
+      <text class="m" x="635" y="186" text-anchor="middle">Codex</text>
+      <line class="arrow" x1="635" y1="82" x2="635" y2="138" marker-end="url(#ah)"/>
+
+      <rect class="human" x="350" y="140" width="170" height="62" rx="8"/>
+      <text class="t" x="435" y="166" text-anchor="middle">Human approval</text>
+      <text class="m" x="435" y="186" text-anchor="middle">final state on GitHub</text>
+      <line class="arrow" x1="560" y1="171" x2="522" y2="171" marker-end="url(#ah)"/>
+
+      <rect class="box" x="160" y="140" width="150" height="62" rx="8"/>
+      <text class="t" x="235" y="166" text-anchor="middle">Merge</text>
+      <text class="m" x="235" y="186" text-anchor="middle">Claude Opus</text>
+      <line class="arrow" x1="350" y1="171" x2="312" y2="171" marker-end="url(#ah)"/>
+
+      <!-- Loop: rounds -->
+      <path class="loop" d="M 590 138 L 590 112 L 275 112 L 275 85" marker-end="url(#ahl)"/>
+      <text class="loopt" x="432" y="130" text-anchor="middle">next round · 3 rounds by default</text>
+    </svg>
+    <figcaption>Every agent step posts its output as a GitHub comment, so the whole history of a change is readable in one place.</figcaption>
+  </figure>
+
+  <h3>How a run works</h3>
+  <ol class="steps">
+    <li><b>Claim.</b> Someone opens an issue on GitHub. An agent claims it through a shared claim system, so several people's agents can work the same repository without colliding.</li>
+    <li><b>Plan.</b> Claude writes the plan: Fable when the token budget allows, since it plans best, and Opus otherwise.</li>
+    <li><b>Review the plan.</b> Codex reviews the plan before any code is written.</li>
+    <li><b>Implement.</b> Claude Opus writes the code.</li>
+    <li><b>Review the code.</b> Codex reviews the implementation.</li>
+    <li><b>Repeat.</b> The cycle runs three rounds by default to iron out problems, and more when a person or an agent flags a major issue.</li>
+    <li><b>Approve and merge.</b> A person reads the final state on GitHub and approves. Opus merges.</li>
+  </ol>
+
+  <h3>Who does what</h3>
+  <table class="roles">
+    <thead><tr><th>Model</th><th>Role</th></tr></thead>
+    <tbody>
+      <tr><td>Claude Fable</td><td>Planner, when the token budget allows</td></tr>
+      <tr><td>Claude Opus</td><td>Implementer and merger; planner when Fable isn't used</td></tr>
+      <tr><td>OpenAI Codex</td><td>Reviewer for both the plan and the code</td></tr>
+      <tr><td>Grok</td><td>Also in the model pool</td></tr>
+      <tr><td>A person</td><td>Approves every merge; can send work back for more rounds</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Design choices</h3>
+  <div class="choices">
+    <div class="choice"><h4>Cross-model review</h4><p>The model that writes the code never reviews it. A different model family checks both the plan and the implementation.</p></div>
+    <div class="choice"><h4>Bounded loops</h4><p>Three rounds by default. Going past that is a deliberate call by a person or an agent, not an open-ended loop.</p></div>
+    <div class="choice"><h4>A human gate</h4><p>Nothing merges without a person's approval, however many rounds the agents have run.</p></div>
+    <div class="choice"><h4>An audit trail by default</h4><p>Every step is a GitHub comment, so anyone can see how a change was planned, challenged and fixed.</p></div>
+    <div class="choice"><h4>Cost-aware routing</h4><p>Planning goes to the strongest model when the token budget allows, and falls back to Opus when it doesn't.</p></div>
+    <div class="choice"><h4>Built for teams</h4><p>The claim system lets several people's agents share one repository without picking up the same issue.</p></div>
+  </div>
+</section>
+
+<section id="work">
+  <p class="eyebrow mono">Work</p>
+  <h2>Experience</h2>
+
+  <div class="job">
+    <h3>Founder &amp; Lead Engineer, Aivaro</h3>
+    <div class="when mono">2026 – present</div>
+    <p>A multi-tenant B2B SaaS platform for loyalty programs and Apple/Google Wallet passes. I designed the architecture and run it in production (FastAPI, PostgreSQL, Flutter, Linux on Railway), and work directly with clients on scope and delivery.</p>
+  </div>
+
+  <div class="job">
+    <h3>Senior Engineer, Boubyan Bank</h3>
+    <div class="when mono">2024 – present</div>
+    <p>Technical owner of critical banking systems in a PCI-compliant environment: Switchware, the bank's payment switch, which processes thousands of transactions per second; TellerX, ITM video banking; and CxBanking, CardWizard, Way4, NCR APTRA, HSMs and the Genesys contact center. Implemented the PIN Mailer system for on-request PIN printing and mailing. Led a card management system and a core banking API upgrade.</p>
+  </div>
+
+  <div class="job">
+    <h3>Software Engineer, General Motors</h3>
+    <div class="when mono">2020 – 2024</div>
+    <p>Built a tool that enabled Super Cruise to double its operating range across the U.S., machine learning dashboards for root-cause analysis and predictive maintenance on battery issues, and Python tooling that saved $20,000 a year.</p>
+  </div>
+
+  <h3>Education &amp; languages</h3>
+  <p class="sub">B.S. Electrical &amp; Computer Engineering, University of Arizona (2020). Native Arabic and English.</p>
+</section>
+
+<footer class="mono">Bader Jeragh · Kuwait · Earlier work: <a href="https://github.com/bjeragh">github.com/bjeragh</a></footer>
+
+</main>
+</body>
+</html>
